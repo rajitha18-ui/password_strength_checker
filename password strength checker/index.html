@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main container for the password checker -->
+    <div class="container">
+        <!-- Header section with title and theme toggle -->
+        <div class="header">
+            <h1>Password Strength Checker</h1>
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+
+        <!-- Password input section -->
+        <div class="input-section">
+            <label for="password" class="password-label">Enter your password:</label>
+            <div class="password-input-wrapper">
+                <input 
+                    type="password" 
+                    id="password" 
+                    placeholder="Type your password here..."
+                    autocomplete="new-password"
+                >
+                <button id="togglePassword" class="toggle-password" aria-label="Toggle password visibility">
+                    👁️
+                </button>
+            </div>
+        </div>
+
+        <!-- Strength indicator section -->
+        <div class="strength-section">
+            <div class="strength-meter">
+                <div id="strengthBar" class="strength-bar"></div>
+            </div>
+            <div id="strengthText" class="strength-text">Enter a password to check its strength</div>
+        </div>
+
+        <!-- Criteria checklist -->
+        <div class="criteria-section">
+            <h3>Password Requirements:</h3>
+            <ul class="criteria-list">
+                <li id="lengthCriteria" class="criteria-item">
+                    <span class="criteria-icon">✗</span>
+                    <span class="criteria-text">At least 8 characters</span>
+                </li>
+                <li id="uppercaseCriteria" class="criteria-item">
+                    <span class="criteria-icon">✗</span>
+                    <span class="criteria-text">Contains uppercase letter (A-Z)</span>
+                </li>
+                <li id="lowercaseCriteria" class="criteria-item">
+                    <span class="criteria-icon">✗</span>
+                    <span class="criteria-text">Contains lowercase letter (a-z)</span>
+                </li>
+                <li id="numberCriteria" class="criteria-item">
+                    <span class="criteria-icon">✗</span>
+                    <span class="criteria-text">Contains number (0-9)</span>
+                </li>
+                <li id="specialCriteria" class="criteria-item">
+                    <span class="criteria-icon">✗</span>
+                    <span class="criteria-text">Contains special character (!@#$%^&*)</span>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Suggestions section -->
+        <div class="suggestions-section">
+            <h3>Suggestions for Improvement:</h3>
+            <ul id="suggestionsList" class="suggestions-list">
+                <li>Start typing to see suggestions...</li>
+            </ul>
+        </div>
+
+        <!-- Footer with additional info -->
+        <div class="footer">
+            <p>💡 <strong>Tip:</strong> Use a unique password for each account and consider using a password manager.</p>
+        </div>
+    </div>
+
+    <!-- Link to JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
